@@ -1,0 +1,295 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #333;
+  background-color: #f9fafb;
+  scroll-behavior: smooth;
+}
+
+/* Container */
+.container {
+  width: 85%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  background-color: #0b0c10;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.8em;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #00bcd4;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00bcd4;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: #fff;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h2 {
+  font-size: 2.4em;
+  margin-bottom: 15px;
+}
+
+.hero h2 span {
+  color: #00bcd4;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.7;
+  color: #ddd;
+}
+
+.btn {
+  background-color: #00bcd4;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #fff;
+  color: #16213e;
+}
+
+/* About Section */
+.about {
+  padding: 80px 0;
+  background-color: #d3e6f8;
+}
+
+.img {
+  height: 500px;
+  width: 500px;
+  border-radius: 100%;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 50px;
+  /* background-color: #606060; */
+}
+
+.about-text {
+  flex: 1;
+  width: 30px;
+  /* height: 30px; */
+  /* border: 2px solid yellow; */
+}
+
+.about-text h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #16213e;
+}
+
+.about-text p {
+  line-height: 1.8;
+  color: #555;
+  font-size: larger;
+}
+
+/* .about-image img {
+  width: 280px;
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+} */
+
+/* Portfolio Section */
+.portfolio {
+  background-color: #f0f4f8;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.portfolio h2 {
+  font-size: 2em;
+  color: #16213e;
+  margin-bottom: 40px;
+}
+
+.project-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+  gap: 30px;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover img {
+  transform: scale(1.05);
+}
+
+.proimg {
+  height: 150px;
+  width: 10px;
+}
+
+.project-info {
+  padding: 20px;
+}
+
+.project-info h3 {
+  color: #16213e;
+  margin-bottom: 10px;
+}
+
+.project-info p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Contact Section */
+.contact {
+  background-color: #16213e;
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1em;
+}
+
+.contact-form button {
+  background-color: #00bcd4;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #fff;
+  color: #16213e;
+}
+
+/* Footer */
+footer {
+  background-color: #0b0c10;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+}
+
+footer p {
+  letter-spacing: 0.5px;
+  height: 70px;
+}
+
+.foter {
+  border-top: 2px solid yellow;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .about-image img {
+    width: 200px;
+  }
+
+  .hero h2 {
+    font-size: 1.8em;
+  }
+}
